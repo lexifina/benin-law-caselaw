@@ -1,0 +1,11 @@
+{
+  "path": "benin/national/caselaw",
+  "name": "Case law: Bénin : jurisprudence (privé)",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "bj/national/caselaw",
+  "coverage": "6,185 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

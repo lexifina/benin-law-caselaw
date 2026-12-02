@@ -1,4 +1,4 @@
-# Bénin : jurisprudence (privé)
+# Bénin : jurisprudence
 
 Décisions de la Cour constitutionnelle du Bénin telles que publiées par la Cour (courconstitutionnelle.bj),
 une par fichier : `dcc/<année>/` (décisions ordinaires), `el/`, `ep/`, `eg/` (contentieux électoral législatif,
